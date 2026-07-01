@@ -1,0 +1,2 @@
+# thadd
+knowledge law
